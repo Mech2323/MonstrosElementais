@@ -38,13 +38,15 @@ public class MonstrosElementais : MonoBehaviour
                     }
                     else if (monstroinimigo == 2)
                     {
+                        ++pontosIA;
                         print("O monstro de pedra inimigo vence o seu! Seus Pontos: " + pontos + ", pontos inimigos: " + pontosIA);
-                        pontosIA++;
+                        
                     }
                     else if (monstroinimigo == 3)
                     {
+                        ++pontos;
                         print("O Seu monstro de água vence o monstro de fogo inimigo! Seus Pontos: " + pontos + ", pontos inimigos: " + pontosIA);
-                        pontos++;
+                        
                     }
                     agua = false;
                 if (pontos == 3)
@@ -68,13 +70,15 @@ public class MonstrosElementais : MonoBehaviour
                     }
                     else if (monstroinimigo == 3)
                     {
+                    ++pontosIA;
                         print("O monstro de fogo inimigo vence o seu! Seus Pontos: " + pontos + ", pontos inimigos: " + pontosIA );
-                        pontosIA++;
+                        
                     }
                     else if (monstroinimigo == 1)
                     {
+                    ++pontos;
                         print("O Seu monstro de pedra vence o monstro de água inimigo! Seus Pontos: " + pontos + ", pontos inimigos: " + pontosIA );
-                        pontos++;
+                        
                     }
                     pedra = false;
                 if (pontos == 3)
@@ -97,14 +101,14 @@ public class MonstrosElementais : MonoBehaviour
 
                     }
                     else if (monstroinimigo == 1)
-                    {
+                    { ++pontosIA;
                         print("O monstro de água inimigo vence o seu! Seus Pontos: " + pontos + ", pontos inimigos: " + pontosIA );
-                        pontosIA++;
+                       
                     }
                     else if (monstroinimigo == 2)
-                    {
+                    {    ++pontos;
                         print("O Seu monstro de fogo vence o monstro de pedra inimigo! Seus Pontos: " + pontos + ", pontos inimigos: " + pontosIA );
-                        pontos++;
+                        
                     }
                     fogo = false;
                 if (pontos == 3)
